@@ -1,0 +1,5 @@
+Plus Jakarta Sans — Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+Licensed under the SIL Open Font License, Version 1.1 (https://scripts.sil.org/OFL).
+The font files in res/font/ are unmodified copies of the official static TTFs (Regular, Medium,
+SemiBold, Bold, ExtraBold). You may use, study, copy, merge, embed, modify, redistribute, and sell
+modified and unmodified copies of the Font Software, subject to the conditions in the OFL 1.1.

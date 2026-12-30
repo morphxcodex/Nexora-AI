@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Never back up the encrypted API-key store or chat history -->
+    <exclude domain="sharedpref" path="velox_secure_prefs.xml" />
+    <exclude domain="database" path="velox.db" />
+</full-backup-content>

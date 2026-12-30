@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette (mirrors ui/theme/Color.kt) -->
+    <color name="obsidian">#121022</color>
+    <color name="obsidian_elevated">#1C1836</color>
+    <color name="electric_cyan">#B794F6</color>
+    <color name="deep_violet">#7000FF</color>
+    <color name="emerald">#10B981</color>
+    <!-- Light theme window background (soft lavender) -->
+    <color name="window_bg">#FBFAFF</color>
+    <color name="light_background">#FBFAFF</color>
+</resources>

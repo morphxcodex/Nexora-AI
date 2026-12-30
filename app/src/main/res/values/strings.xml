@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nexora AI</string>
+
+    <string name="accessibility_service_label">Nexora AI Automation</string>
+    <string name="accessibility_service_description">Lets Nexora AI read what is currently on your screen and perform taps, swipes and text input inside other apps so it can finish the tasks you ask for (for example: open Messenger, find a contact and send a message). Nexora AI only looks at the screen while it is executing one of your commands. You can switch this off at any time in Settings → Accessibility.</string>
+
+    <string name="notification_listener_label">Nexora AI Notification Reader</string>
+
+    <string name="agent_channel_name">Nexora Agent</string>
+    <string name="agent_channel_description">Shows when the Nexora AI agent is running in the background</string>
+    <string name="agent_notification_title">Nexora AI is active</string>
+    <string name="agent_notification_listening">Listening for your command…</string>
+    <string name="agent_notification_idle">Agent active — open the app or just speak</string>
+    <string name="agent_notification_thinking">Working on it…</string>
+    <string name="action_stop">Stop agent</string>
+    <string name="action_open">Open</string>
+</resources>

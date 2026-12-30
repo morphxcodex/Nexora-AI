@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brand mark for the system splash: the particle orb (violet → blue) with its luminous ring.
+     The body uses a linear gradient on purpose – android:radius of vector radial gradients is a
+     dimension attribute that aapt2 only accepts with a unit, and TypedArray.getFloat() would then
+     throw at inflate time on current Android releases. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- luminous ring -->
+    <path
+        android:pathData="M54,54m-29,0a29,29 0 1,1 58,0a29,29 0 1,1 -58,0"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="25" android:startY="54"
+                android:endX="83" android:endY="54"
+                android:startColor="#5B4BFF"
+                android:endColor="#2F80ED" />
+        </aapt:attr>
+    </path>
+    <!-- orb body: light violet (top-left, lit side) → deep blue (bottom-right) -->
+    <path
+        android:pathData="M54,54m-25,0a25,25 0 1,1 50,0a25,25 0 1,1 -50,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="32" android:startY="32"
+                android:endX="78" android:endY="78"
+                android:startColor="#9F8CFF"
+                android:centerColor="#6D5DF6"
+                android:endColor="#2F80ED" />
+        </aapt:attr>
+    </path>
+    <!-- specular highlight -->
+    <path
+        android:pathData="M46,42m-6,0a6,6 0 1,1 12,0a6,6 0 1,1 -12,0"
+        android:fillColor="#66FFFFFF" />
+</vector>

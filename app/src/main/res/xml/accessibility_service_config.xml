@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    VeloxAccessibilityService configuration.
+    • canRetrieveWindowContent → read UI nodes (text, buttons, input fields)
+    • canPerformGestures       → tap / swipe when a node has no click action
+    • flagRetrieveInteractiveWindows → access every window (dialogs, keyboards, split screen)
+    • flagReportViewIds        → stable resource ids (com.whatsapp:id/send …)
+    Event types are limited to what the agent actually uses to keep overhead low.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewClicked|typeViewFocused|typeViewTextChanged|typeNotificationStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagRetrieveInteractiveWindows|flagReportViewIds|flagIncludeNotImportantViews"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:canTakeScreenshot="true"
+    android:description="@string/accessibility_service_description"
+    android:label="@string/accessibility_service_label"
+    android:notificationTimeout="100"
+    android:settingsActivity="com.velox.ai.MainActivity" />
